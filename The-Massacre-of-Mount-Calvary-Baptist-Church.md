@@ -19,11 +19,11 @@ Always check your Internet browsers address bar!  When getting information from 
 ### GitHub
 GitHub is the SotC’s only permanent and primary online presence for Mission 23. GitHub is also hosts the original repository, which we still update: https://github.com/MCBCMF/MCBCMassacre. 
 
-![IMG_0691](https://github.com/Mission23/MCBCMassacre/assets/140252803/b9f4d7b9-04b8-452e-8d7e-d71a6db8fce6)
+![IMG_0691](https://github.com/theServants/MCBCMassacre/assets/140252803/b9f4d7b9-04b8-452e-8d7e-d71a6db8fce6)
 
-At the current time, there is only one definitive place you can obtain the best information about this  massacre that is: [https://GitHub.com/Mission23](https://github.com/Mission23). 
+At the current time, there is only one definitive place you can obtain the best information about this  massacre that is: [https://github.com/theServants](https://github.com/theServants). 
 
-Regardless of the link you take to reach here, make sure your make sure it begins with “https://github.com/mission23/“ be check your address bar (see image above, iOS/iPhone shown), you may have to tap the address bar for the full address to be shown.  
+Regardless of the link you take to reach here, make sure your make sure it begins with “https://github.com/theServants/“ be check your address bar (see image above, iOS/iPhone shown), you may have to tap the address bar for the full address to be shown.  
 
 Make sure that’s the site where you are when reading about Mount Calvary Baptist Church, failure to do so can result in you consuming bad information. 
 
@@ -37,7 +37,7 @@ While He does not require worship or prayer, nor does He endorse or prefer any r
 
 For the foreseeable future, We know there will be a lot of things said that distort the truth. The Creator suggests you simply pray anytime you consume anything about Mount Calvary Baptist Church, or any other church massacred by the CIA. 
 
-We use the hashtag [#PrayToVerify](https://github.com/Mission23/Mission23/wiki/%23PrayToVerify) a lot, that’s because some things are very hard to believe. But no one can make you feel any kind of way, He can and will when you ask Him to. 
+We use the hashtag [#PrayToVerify](https://github.com/theServants/Mission23/wiki/%23PrayToVerify) a lot, that’s because some things are very hard to believe. But no one can make you feel any kind of way, He can and will when you ask Him to. 
 
 * You are: 
      - Reading about a church that is located on Todds Road in Lexington, KY; or 
@@ -74,11 +74,11 @@ Out of His concern for the emotional wellbeing of all humanity, the Creator has 
 
 ***
 # The Massacre at Mount Calvary Baptist Church
-![IMG_0117](https://github.com/Mission23/Mission23/assets/140252803/5b61181a-de0c-4cf3-be46-9bb34b398e55)
+![IMG_0117](https://github.com/theServants/Mission23/assets/140252803/5b61181a-de0c-4cf3-be46-9bb34b398e55)
 
 A small church on Todds Road in remote Lexington, Kentucky is the site of the largest massacre inside of a church in US history.
 
-It began during morning services the first Sunday in April 2023 when everyone in attendance was killed. Approximately 125 people died that Sunday. The massacre’s coverup has started a genocide referred to as the [Bluegrass Genocide](https://github.com/mission23/mission23/wiki/The-Bluegrass-Genocide) by the SotC. The massacre was one event in a larger tragedy that has affected every country on Earth and almost every human being on Earth.  
+It began during morning services the first Sunday in April 2023 when everyone in attendance was killed. Approximately 125 people died that Sunday. The massacre’s coverup has started a genocide referred to as the [Bluegrass Genocide](https://github.com/theServants/mission23/wiki/The-Bluegrass-Genocide) by the SotC. The massacre was one event in a larger tragedy that has affected every country on Earth and almost every human being on Earth.  
 
 The death toll from the subsequent genocide, which is ongoing, comes from families and friends of the initial victims of the massacre that attended funerals held at the church. People calling the church looking for loved ones are provided funeral arrangements on a return call. The funeral is 
 
@@ -90,7 +90,7 @@ Additional deaths have occurred after individuals made reports of missing friend
 
 More than 125 men, women and children were killed that first Sunday, and over 1,000 lives in total have been lost.
 
-The cover-up operation launch for the CIA has created the nation’s  first genocide of a non-indigenous people, and the first genocide in the world targeting Christians. The death toll is comprised of African-American, Caucasian, Latino and Asian victims. See: [The Bluegrass Genocide](https://github.com/mission23/mission23/wiki/The-Bluegrass-Genocide)
+The cover-up operation launch for the CIA has created the nation’s  first genocide of a non-indigenous people, and the first genocide in the world targeting Christians. The death toll is comprised of African-American, Caucasian, Latino and Asian victims. See: [The Bluegrass Genocide](https://github.com/theServants/mission23/wiki/The-Bluegrass-Genocide)
 
 ## Location
 
@@ -98,7 +98,7 @@ Mount Calvary Baptist Church is located at 4742 Todds Rd. in Lexington, KY.  The
 
 The city of Lexington spans every square inch of Fayette county. The location of Mount Calvary Baptist Church almost makes it ideal for such a massacre. The church’s address conveys city, however, if Fayette county were any other county, the church would be in a rural suburb called Pricetown. (See [Google Maps](https://maps.app.goo.gl/nZgjiHDMm8bGsM2e7?g_st=ic))
 
-![IMG_0430](https://github.com/Mission23/MCBCMassacre/assets/140252803/92105bb7-0bf3-457f-a14e-076162840973)
+![IMG_0430](https://github.com/theServants/MCBCMassacre/assets/140252803/92105bb7-0bf3-457f-a14e-076162840973)
 
 ## Anatomy of Attack
 
@@ -127,7 +127,7 @@ The rear entrances are the lesser used entrances with the women’s anteroom bei
 
 Simultaneously, the group that was waiting outside came from the rear parking lot of the church and gathered outside on the front steps of the church, largely undetected by the congregation. 
 
-![Floorplan of Mount Calvary Baptist Church](https://github.com/Mission23/Mission23/blob/master/assets/floorplan.png)
+![Floorplan of Mount Calvary Baptist Church](https://github.com/theServants/Mission23/blob/master/assets/floorplan.png)
 
 Jacobsen got up from her seat in the sanctuary and went outside and met up with the team gathering in front of the church. 
 
@@ -181,13 +181,13 @@ Servant of the Creator Micah has been working to remove the CIA and [[Mount Calv
 The Creator, nor His servants find the use of “Missionary” in the name comical given it that the massacre stems from the [[Creator’s Mission 23 for Life on Earth|]]. 
 
 ## Surprise, Kill, Vanish
-The initial massacre was based on tactics written by Jacobsen in her book, _"Surprise, Kill, Vanish."_  A review of the book can be found on the CIA's [website](https://www.cia.gov/static/Review-Surprise-Kill-Vanish.pdf), a copy is stored in our repository and can be viewed [here](https://github.com/Mission23/MCBCMassacre/blob/base/assets/pdf/20180830_cia_review_surprise_kill_vanish.pdf).  
+The initial massacre was based on tactics written by Jacobsen in her book, _"Surprise, Kill, Vanish."_  A review of the book can be found on the CIA's [website](https://www.cia.gov/static/Review-Surprise-Kill-Vanish.pdf), a copy is stored in our repository and can be viewed [here](https://github.com/theServants/MCBCMassacre/blob/base/assets/pdf/20180830_cia_review_surprise_kill_vanish.pdf).  
 
 The Creator says, “Much like _’Able Danger’_ was the blueprint for 9/11.  _’Surprise, Kill, Vanish’_ was the blueprint used by the CIA for the initial attach Mount Calvary Baptist Church on the first Sunday.”
 
-![IMG_0330](https://github.com/Mission23/MCBCMassacre/assets/140252803/348262e4-5f2d-4055-8157-9d12285435e4)
+![IMG_0330](https://github.com/theServants/MCBCMassacre/assets/140252803/348262e4-5f2d-4055-8157-9d12285435e4)
 
-![IMG_0329](https://github.com/Mission23/MCBCMassacre/assets/140252803/24fa38cf-4768-4b60-8533-b7785c9b1d3f)
+![IMG_0329](https://github.com/theServants/MCBCMassacre/assets/140252803/24fa38cf-4768-4b60-8533-b7785c9b1d3f)
 Jacobsen. 
 
 ## Confirmation by the CIA
@@ -200,10 +200,10 @@ Micah put the ring in a safe place and the CIA has tried repeatedly to take it b
 
 The ring was given to Rev. Dr. Felix G. Williams, III upon his graduation from seminary and shows how he rarely removed it. 
 
-![IMG_0002](https://github.com/mission23/mission23/assets/140292625/e1a5c148-a267-40e6-8e3f-668c4d6e89a0)
-![IMG_0001](https://github.com/mission23/mission23/assets/140292625/ff393a06-410c-47ac-b390-d1e5f44d1324)
+![IMG_0002](https://github.com/theServants/mission23/assets/140292625/e1a5c148-a267-40e6-8e3f-668c4d6e89a0)
+![IMG_0001](https://github.com/theServants/mission23/assets/140292625/ff393a06-410c-47ac-b390-d1e5f44d1324)
 
 The second confirmation came when they held a photo shoot at the church that prominently featured models who appeared to look like the family members of Micah. Micah wrote about the [Pastoral Anniversary on medium.com](https://medium.com/@theServantsoftheCreator/40th-pastoral-anniversary-9ce004764732).
 
 ## See Also
-* [The Bluegrass Genocide](https://github.com/mission23/mission23/wiki/The-Bluegrass-Genocide)
+* [The Bluegrass Genocide](https://github.com/theServants/mission23/wiki/The-Bluegrass-Genocide)

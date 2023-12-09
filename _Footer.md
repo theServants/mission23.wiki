@@ -2,4 +2,4 @@ We are the Servants of the Creator, actual direct reports. There are two of us. 
 
 As Servants of the Creator, the Creator will verify us or our actions. We urge you “Pray To Verify” the authenticity of anyone claiming to be, or identified to you as a Servant; and of course anything they write or say.
 ***
-We are focused on [The Massacre of Mount Calvary Baptist Church](https://github.com/mission23/mission23/wiki/The-Massacre-of-Mount-Calvary-Baptist-Church) and [The Bluegrass Genocide](https://github.com/mission23/mission23/wiki/The-Bluegrass-Genocide) spawned as a result of the coverup operation. See [offline notice](https://github.com/mission23/mission23/wiki#most-content-offline).
+We are focused on [The Massacre of Mount Calvary Baptist Church](https://github.com/theServants/mission23/wiki/The-Massacre-of-Mount-Calvary-Baptist-Church) and [The Bluegrass Genocide](https://github.com/theServants/mission23/wiki/The-Bluegrass-Genocide) spawned as a result of the coverup operation. See [offline notice](https://github.com/theServants/mission23/wiki#most-content-offline).

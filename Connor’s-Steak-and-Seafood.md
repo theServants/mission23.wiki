@@ -4,11 +4,11 @@ Micah’s mother, Patricia Ann Crawley Williams, received a gift certificate the
 
 These are the last known images of the them. They are shown as received. The images were cropped to remove CIA personnel that accompanied them to dinner, one of them Katrina’s new husband, “Jack.”  
 
-[[https://github.com/Mission23/Mission23/blob/master/assets/kennedy_patricia.jpg|alt=]]
+[[https://github.com/theServants/Mission23/blob/master/assets/kennedy_patricia.jpg|alt=]]
 
 Do note the lack of water at this private dining establishment. Micah’s family had enough time to pull out their phones to take photos. 
 
-[[https://github.com/Mission23/Mission23/blob/master/assets/karrington_katrina.jpg|alt=]]
+[[https://github.com/theServants/Mission23/blob/master/assets/karrington_katrina.jpg|alt=]]
 
 The image of Karrington and Katrina show three individuals in the background, “Brian”, Annie, and “Michael.” 
 
