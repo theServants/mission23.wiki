@@ -74,7 +74,7 @@ Out of His concern for the emotional wellbeing of all humanity, the Creator has 
 
 ***
 # The Massacre at Mount Calvary Baptist Church
-![IMG_0117](https://github.com/theServants/Mission23/assets/140252803/5b61181a-de0c-4cf3-be46-9bb34b398e55)
+![IMG_0067](https://github.com/theServants/mission23/assets/140292625/4e750869-efdc-42ed-9a65-3e6a60fe0e74)
 
 A small church on Todds Road in remote Lexington, Kentucky is the site of the largest massacre inside of a church in US history.
 
@@ -93,12 +93,11 @@ More than 125 men, women and children were killed that first Sunday, and over 1,
 The cover-up operation launch for the CIA has created the nation’s  first genocide of a non-indigenous people, and the first genocide in the world targeting Christians. The death toll is comprised of African-American, Caucasian, Latino and Asian victims. See: [The Bluegrass Genocide](https://github.com/theServants/mission23/wiki/The-Bluegrass-Genocide)
 
 ## Location
+![IMG_0068](https://github.com/theServants/mission23/assets/140292625/e413f907-c057-4783-a9b2-752312eee093)
 
 Mount Calvary Baptist Church is located at 4742 Todds Rd. in Lexington, KY.  The church is in a remote area of Lexington with very low traffic and very few, if any, routine police patrols.
 
 The city of Lexington spans every square inch of Fayette county. The location of Mount Calvary Baptist Church almost makes it ideal for such a massacre. The church’s address conveys city, however, if Fayette county were any other county, the church would be in a rural suburb called Pricetown. (See [Google Maps](https://maps.app.goo.gl/nZgjiHDMm8bGsM2e7?g_st=ic))
-
-![IMG_0430](https://github.com/theServants/MCBCMassacre/assets/140252803/92105bb7-0bf3-457f-a14e-076162840973)
 
 ## Anatomy of Attack
 
@@ -121,13 +120,14 @@ After Thompson received the call from Micah, according to the Creator, she sent 
 
 Jacobsen sent a message to the supervisor of the group outside. The group made up of approximately fifty men and one woman were dressed in all black. 
 
+![IMG_0069](https://github.com/theServants/mission23/assets/140292625/b1d51626-eb44-4622-936b-71999f232860)
+
+
 Four men armed with shotguns quietly entered the church through the exterior door of the anteroom outside of the women’s restroom on the northwest corner of the church, two of the men went into the adjoining men’s anteroom. 
 
 The rear entrances are the lesser used entrances with the women’s anteroom being the one generally used due to the layout of the parking lot. During services, the doors between the anterooms to the sanctuary are closed to prevent interruptions from other activities in the rear of the church. 
 
 Simultaneously, the group that was waiting outside came from the rear parking lot of the church and gathered outside on the front steps of the church, largely undetected by the congregation. 
-
-![Floorplan of Mount Calvary Baptist Church](https://github.com/theServants/Mission23/blob/master/assets/floorplan.png)
 
 Jacobsen got up from her seat in the sanctuary and went outside and met up with the team gathering in front of the church. 
 
@@ -181,14 +181,14 @@ Servant of the Creator Micah has been working to remove the CIA and [[Mount Calv
 The Creator, nor His servants find the use of “Missionary” in the name comical given it that the massacre stems from the [[Creator’s Mission 23 for Life on Earth|]]. 
 
 ## Surprise, Kill, Vanish
+![IMG_0071](https://github.com/theServants/mission23/assets/140292625/83d7c01d-259e-417c-bb18-8f3bf84c3c5b)
+
 The initial massacre was based on tactics written by Jacobsen in her book, _"Surprise, Kill, Vanish."_  A review of the book can be found on the CIA's [website](https://www.cia.gov/static/Review-Surprise-Kill-Vanish.pdf), a copy is stored in our repository and can be viewed [here](https://github.com/theServants/MCBCMassacre/blob/base/assets/pdf/20180830_cia_review_surprise_kill_vanish.pdf).  
 
+![IMG_0070](https://github.com/theServants/mission23/assets/140292625/0ea68be2-bf7d-4a77-93b4-1c8aff4ba1a0)
+
+
 The Creator says, “Much like _’Able Danger’_ was the blueprint for 9/11.  _’Surprise, Kill, Vanish’_ was the blueprint used by the CIA for the initial attach Mount Calvary Baptist Church on the first Sunday.”
-
-![IMG_0330](https://github.com/theServants/MCBCMassacre/assets/140252803/348262e4-5f2d-4055-8157-9d12285435e4)
-
-![IMG_0329](https://github.com/theServants/MCBCMassacre/assets/140252803/24fa38cf-4768-4b60-8533-b7785c9b1d3f)
-Jacobsen. 
 
 ## Confirmation by the CIA
 
@@ -196,12 +196,14 @@ The CIA inadvertently confirmed the murder of Rev. Dr. Felix G. Williams, III on
 
 The first confirmation came when a CIA Officer placed the ecclesiastical clergy ring of the Rev. Dr. Felix G. Williams, III beside him in a display of pride and winning at keeping him silenced. 
 
+![IMG_0073](https://github.com/theServants/mission23/assets/140292625/78abdf6f-9023-4176-9c72-aff7158189b9)
+
 Micah put the ring in a safe place and the CIA has tried repeatedly to take it back. 
 
 The ring was given to Rev. Dr. Felix G. Williams, III upon his graduation from seminary and shows how he rarely removed it. 
 
-![IMG_0002](https://github.com/theServants/mission23/assets/140292625/e1a5c148-a267-40e6-8e3f-668c4d6e89a0)
-![IMG_0001](https://github.com/theServants/mission23/assets/140292625/ff393a06-410c-47ac-b390-d1e5f44d1324)
+![IMG_0072](https://github.com/theServants/mission23/assets/140292625/e498a9e5-6e9c-4586-8bce-36fa60ce1a29)
+
 
 The second confirmation came when they held a photo shoot at the church that prominently featured models who appeared to look like the family members of Micah. Micah wrote about the [Pastoral Anniversary on medium.com](https://medium.com/@theServantsoftheCreator/40th-pastoral-anniversary-9ce004764732).
 
