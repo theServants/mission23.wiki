@@ -17,15 +17,8 @@ We have provided screenshots of the charade’s videos they are producing. They 
 Always check your Internet browsers address bar!  When getting information from the SotC or anything that quotes the Creator (capital C) directly. 
 
 ### GitHub
-GitHub is the SotC’s only permanent and primary online presence for Mission 23. GitHub is also hosts the original repository, which we still update: https://github.com/MCBCMF/MCBCMassacre. 
-
-![IMG_0691](https://github.com/theServants/MCBCMassacre/assets/140252803/b9f4d7b9-04b8-452e-8d7e-d71a6db8fce6)
-
-At the current time, there is only one definitive place you can obtain the best information about this  massacre that is: [https://github.com/theServants](https://github.com/theServants). 
-
-Regardless of the link you take to reach here, make sure your make sure it begins with “https://github.com/theServants/“ be check your address bar (see image above, iOS/iPhone shown), you may have to tap the address bar for the full address to be shown.  
-
-Make sure that’s the site where you are when reading about Mount Calvary Baptist Church, failure to do so can result in you consuming bad information. 
+* The [mission23 wiki](https://github.com/theServants/mission23/wiki) on [https://github.com/theServants](https://github.com/)
+* The original repository, which we still update: [MCBCMF/MCNCMassacre](https://github.com/MCBCMF/MCBCMassacre).
 
 ### Medium
 From time-to-time the Servants may write an article covering any task or objective during the mission. The only place the Creator has allowed him to use is Medium. You can find them there by visiting  [medium.com/@theServantsoftheCreator](https://medium.com/@theServantsoftheCreator). 
